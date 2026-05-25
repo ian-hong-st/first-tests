@@ -33,6 +33,30 @@ Composite personas built from research. No real names or identifying details. Up
 **Key stressors:** Decision-making under ambiguity; accountability for whole-floor outcomes.
 **Accessibility considerations:** Often standing/walking — UI must support glance-from-distance scanning of overall state.
 
+## P4 — Airfield Ground Lighting Technician (AGL Tech)
+
+**Role:** Maintains and repairs airfield ground lighting (AGL) systems — runway edge lights, taxiway lighting, approach lighting, stop bars, and PAPI units.
+**Shift:** Primarily scheduled maintenance windows (late-night to pre-dawn) to minimise traffic impact. On-call 24/7 for emergency light outages.
+**Primary tasks:** Scheduled lamp inspection and replacement; fault diagnosis and repair; submitting NOTAMs for planned outages; coordinating movement area entry and exit with tower; confirming system operational status before runway reopening.
+**Communication with tower:** Must obtain clearance before entering any active movement area. Reports unserviceable lights and estimated repair duration. Calls "clear of runway" on task completion. Uses ground frequency or a designated airfield ops frequency.
+**Key stressors:** Working in darkness immediately adjacent to active runways; hearing protection worn at all times limits situational awareness; tight maintenance windows before first departure; pressure to vacate rapidly if traffic schedule changes.
+**Accessibility considerations:**
+- Vehicle-mounted radio — system display must remain legible through windshield and under work-light spillover.
+- Comms are primarily voice; UI must surface tower clearances and hold instructions visually without requiring attention away from the airfield.
+- Gloves worn in field — touchscreen interaction not reliable; prefer large tap targets or hardware controls.
+
+## P5 — Airfield Maintenance Operative (AMO)
+
+**Role:** Conducts routine airfield inspections, FOD checks, pavement surveys, and general-purpose maintenance on the movement area. Operates sweepers, line-marking equipment, and bird/wildlife dispersal vehicles.
+**Shift:** Mandatory pre-ops inspection before first departure (typically 05:00–06:00 local). Otherwise day-weighted with on-call availability for reactive runway closures (FOD, bird strike, fluid spill).
+**Primary tasks:** Pre-departure FOD walks and vehicle sweeps; pavement and surface condition reporting; wildlife hazard management; coordinating movement area entry/exit with tower; acting as second safety vehicle during AGL lighting maintenance on active runways.
+**Communication with tower:** Same clearance procedures as P4. Typically calls on ground frequency for movement area entry; may also hold an airport ops radio channel simultaneously. Reports hazards (FOD, standing water, excursion debris, wildlife) to tower in real time.
+**Key stressors:** Pre-ops time pressure to clear all runways before the first departure; working across all weather; monitoring two radio channels (ops + GND) concurrently; rapid handoff when runway must reopen.
+**Accessibility considerations:**
+- Operates in highly variable outdoor light — pre-dawn darkness, direct sunrise glare, fog, rain.
+- Gloves and PPE standard — same touchscreen limitations as P4.
+- Often multi-tasking (driving + radio + hazard observation) — UI must minimise interaction steps for status updates.
+
 ---
 
 ## Cross-cutting design implications
@@ -41,3 +65,4 @@ Composite personas built from research. No real names or identifying details. Up
 - **Glanceability** — Information density is high; primary state must be readable in <500ms from 1m+ distance.
 - **No modal blockers** — Controllers cannot be blocked by a dialog. Errors and confirmations must be inline, dismissible, and recoverable.
 - **Fatigue-tolerant** — Avoid fine pointer targets (<40px) and dense visual hierarchies during overnight shifts.
+- **Vehicle user context** — P4 and P5 interact via vehicle-mounted terminals or handheld devices. Assume gloves, variable outdoor lighting, and split attention (driving + radio). Minimum tap target 56px; prefer voice-confirmable actions; critical tower clearances must be visually prominent without requiring acknowledgement interaction.
