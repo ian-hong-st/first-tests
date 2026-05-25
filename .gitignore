@@ -1,0 +1,21 @@
+# Personal Claude settings (do not commit)
+.claude/settings.local.json
+
+# Restricted / sensitive material — never commit (except the README explaining the folder)
+restricted/*
+!restricted/README.md
+
+# Node
+node_modules/
+dist/
+.vite/
+
+# OS / editors
+.DS_Store
+.idea/
+.vscode/
+*.swp
+
+# Env
+.env
+.env.local
