@@ -21,6 +21,12 @@ If you're new to the terminal, that's fine. The three commands below are 90% of 
 
 You can also just talk to Claude in plain English — the slash commands are shortcuts.
 
+## Discussing sensitive concepts with Claude
+
+You can talk to Claude about any operational concept — but use the analog vocabulary in [`domain/chat-analogies.md`](domain/chat-analogies.md) when the real term is restricted or internal. The file maps real airport/ATC concepts (facility zones, comms channels, incident types, personnel roles) to plain-language stand-ins that Claude will understand without anything sensitive appearing in the conversation log.
+
+If a concept isn't in the table, describe the **UX problem** instead of the operational detail — Claude usually doesn't need the specific term to help with a design question.
+
 ## What NOT to put in this repo
 
 This is a restricted/regulated project. Before you paste anything from Notion, email, or an interview, check that it doesn't contain:
