@@ -1,0 +1,15 @@
+{
+  "blockedBy": [
+    "T-016",
+    "T-017"
+  ],
+  "completedDate": null,
+  "createdDate": "2026-05-26",
+  "description": "Spec for the GND/TWR inter-position coordination flow: runway crossing clearances, departure sequencing handoffs, and conflicting clearance resolution. Covers both the GND-side and TWR-side views of the same interaction. Depends on T-016 and T-017 being complete. Output: specs/ground-tower-coordination/spec.md.",
+  "id": "T-018",
+  "order": 40,
+  "phase": "routine-ops",
+  "status": "open",
+  "title": "Ground↔Tower coordination spec",
+  "type": "feature"
+}

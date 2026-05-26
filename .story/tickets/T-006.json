@@ -1,0 +1,12 @@
+{
+  "blockedBy": [],
+  "completedDate": "2026-05-26",
+  "createdDate": "2026-05-26",
+  "description": "Control-room-specific a11y floor in design-system/a11y-rules.md. Covers contrast minimums (7:1 primary, 4.5:1 secondary), no color-only state, 48×48px minimum tap targets, no modal blockers, motion safety (prefers-reduced-motion, no flash >3 Hz), and redundant cues requirement.",
+  "id": "T-006",
+  "order": 60,
+  "phase": "foundation",
+  "status": "complete",
+  "title": "Accessibility rules",
+  "type": "chore"
+}

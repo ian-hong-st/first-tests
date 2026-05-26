@@ -1,0 +1,14 @@
+{
+  "blockedBy": [
+    "T-014"
+  ],
+  "completedDate": null,
+  "createdDate": "2026-05-26",
+  "description": "Spec for the P4/P5 vehicle clearance request flow: requesting entry to movement area, receiving tower clearance visually, hold/cleared state display, and \"clear of runway\" call-back. Vehicle user context: gloves worn, vehicle-mounted terminal, split attention (driving + radio). Minimum 56px tap targets. Output: specs/movement-area-clearance/spec.md.",
+  "id": "T-022",
+  "order": 10,
+  "phase": "ground-ops",
+  "status": "open",
+  "title": "Movement area clearance request spec",
+  "type": "feature"
+}

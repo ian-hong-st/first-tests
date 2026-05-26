@@ -7,7 +7,7 @@ The design system rules for the airport C2 comms project. **All UI work must con
 - `tokens.md` — colors, typography, spacing, motion (the only place these are defined)
 - `components.md` — patterns and components, with usage rules
 - `a11y-rules.md` — accessibility floor: contrast, redundant cues, target sizes, motion safety
-- `voice.md` — copy rules (added when we get there)
+- `voice.md` — copy rules for all UI copy
 
 ## Hard rules (apply to all UI)
 
@@ -22,4 +22,4 @@ The design system rules for the airport C2 comms project. **All UI work must con
 
 - Pull color/spacing/type values from `tokens.md` by name — never hardcode hex/px in prototypes.
 - Reference `a11y-rules.md` in every spec's "Constraints" section.
-- For copy, follow voice rules in root `CLAUDE.md` ("Voice & tone for generated copy").
+- For copy, follow `voice.md` in this folder.

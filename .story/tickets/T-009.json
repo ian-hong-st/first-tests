@@ -1,0 +1,14 @@
+{
+  "blockedBy": [
+    "T-008"
+  ],
+  "completedDate": "2026-05-26",
+  "createdDate": "2026-05-26",
+  "description": "User flow diagram for the ATC crash emergency scenario. Maps decision points, notification sequences, and role handoffs from emergency declaration through runway closure and recovery. Output: specs/aircraft-crash-emergency/flow-atc.md.",
+  "id": "T-009",
+  "order": 20,
+  "phase": "emergency-comms",
+  "status": "complete",
+  "title": "Aircraft crash ATC flow diagram",
+  "type": "task"
+}

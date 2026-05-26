@@ -1,0 +1,14 @@
+{
+  "blockedBy": [
+    "T-011"
+  ],
+  "completedDate": null,
+  "createdDate": "2026-05-26",
+  "description": "React+Tailwind prototype for the aircraft crash emergency scenario. Implements the screens and states from the critiqued spec (T-010/T-011). Uses design system tokens and components — no hardcoded hex or px values. Path: prototypes/src/screens/emergency-crash/.",
+  "id": "T-025",
+  "order": 10,
+  "phase": "prototypes",
+  "status": "open",
+  "title": "Emergency comms prototype",
+  "type": "feature"
+}

@@ -1,0 +1,14 @@
+{
+  "blockedBy": [
+    "T-019"
+  ],
+  "completedDate": null,
+  "createdDate": "2026-05-26",
+  "description": "Heuristic review + accessibility audit of the supervisor overview spec. Focus on glanceability (primary state readable in <500ms at 1m+), information hierarchy, and no-modal-blocker rule. Gate before supervisor prototype work begins.",
+  "id": "T-020",
+  "order": 60,
+  "phase": "routine-ops",
+  "status": "open",
+  "title": "Critique: supervisor overview spec",
+  "type": "task"
+}

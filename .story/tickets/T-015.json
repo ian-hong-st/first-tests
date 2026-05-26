@@ -1,0 +1,12 @@
+{
+  "blockedBy": [],
+  "completedDate": null,
+  "createdDate": "2026-05-26",
+  "description": "Public-domain research covering routine controller workflows: shift handoff procedures, GND/TWR coordination protocols, supervisor oversight duties, and ATIS/NOTAM dissemination. Feeds all Phase 3 specs. Sources: FAA 7110.65Z (shift relief, position relief), ICAO Doc 4444 §2, ATIS broadcast standards.",
+  "id": "T-015",
+  "order": 10,
+  "phase": "routine-ops",
+  "status": "open",
+  "title": "Routine-ops desk research",
+  "type": "task"
+}

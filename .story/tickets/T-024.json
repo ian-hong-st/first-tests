@@ -1,0 +1,15 @@
+{
+  "blockedBy": [
+    "T-022",
+    "T-023"
+  ],
+  "completedDate": null,
+  "createdDate": "2026-05-26",
+  "description": "Heuristic review + accessibility audit of ground-ops specs with explicit focus on vehicle user constraints: pre-dawn/sunrise/fog/rain outdoor lighting, gloves-on interaction, vehicle-mounted terminal legibility through windshield, split attention. Apply P4/P5 persona stressors from domain/personas.md as the primary review lens.",
+  "id": "T-024",
+  "order": 30,
+  "phase": "ground-ops",
+  "status": "open",
+  "title": "Vehicle UI critique (P4/P5)",
+  "type": "task"
+}

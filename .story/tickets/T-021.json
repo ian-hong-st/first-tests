@@ -1,0 +1,14 @@
+{
+  "blockedBy": [
+    "T-015"
+  ],
+  "completedDate": null,
+  "createdDate": "2026-05-26",
+  "description": "Spec for the ATIS and NOTAM display panel: current ATIS letter/identifier, active NOTAMs affecting movement areas, time-critical notice highlighting, and stale-data indication. Must handle simultaneous display of multiple active NOTAMs without visual overload. Output: specs/atis-notam-display/spec.md.",
+  "id": "T-021",
+  "order": 70,
+  "phase": "routine-ops",
+  "status": "open",
+  "title": "ATIS/NOTAM display spec",
+  "type": "feature"
+}

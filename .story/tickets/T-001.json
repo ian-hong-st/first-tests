@@ -1,0 +1,12 @@
+{
+  "blockedBy": [],
+  "completedDate": "2026-05-26",
+  "createdDate": "2026-05-26",
+  "description": "Set up the Claude Code design workflow: CLAUDE.md hierarchy, skills (.claude/skills/), slash commands (.claude/commands/), and folder structure. Establishes the team's primary interface for interacting with Claude Code on this project.",
+  "id": "T-001",
+  "order": 10,
+  "phase": "foundation",
+  "status": "complete",
+  "title": "Workflow scaffolding",
+  "type": "chore"
+}

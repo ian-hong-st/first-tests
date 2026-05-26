@@ -1,0 +1,12 @@
+{
+  "blockedBy": [],
+  "completedDate": "2026-05-26",
+  "createdDate": "2026-05-26",
+  "description": "Populate domain/glossary.md with core ATC acronyms and terms. Public-domain only. Entries follow the standard format: term, expansion, definition, cross-references. Seed for ongoing expansion as new features introduce new terminology.",
+  "id": "T-002",
+  "order": 20,
+  "phase": "foundation",
+  "status": "complete",
+  "title": "ATC glossary initial entries",
+  "type": "chore"
+}

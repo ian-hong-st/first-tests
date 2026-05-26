@@ -1,0 +1,12 @@
+{
+  "blockedBy": [],
+  "completedDate": "2026-05-26",
+  "createdDate": "2026-05-26",
+  "description": "Composite personas for all five user roles: Tower Controller (P1), Ground Controller (P2), Supervisor/Watch Manager (P3), AGL Technician (P4), and Airfield Maintenance Operative (P5). Each persona includes role, shift, primary tasks, key stressors, and accessibility considerations.",
+  "id": "T-003",
+  "order": 30,
+  "phase": "foundation",
+  "status": "complete",
+  "title": "Personas P1–P5",
+  "type": "chore"
+}

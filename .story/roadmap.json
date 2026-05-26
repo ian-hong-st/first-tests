@@ -1,0 +1,37 @@
+{
+  "blockers": [],
+  "date": "2026-05-26",
+  "phases": [
+    {
+      "description": "Domain knowledge base, design system, and team tooling. Establishes the shared vocabulary, visual standards, and Claude Code workflows that all subsequent spec and prototype work depends on.",
+      "id": "foundation",
+      "label": "PHASE 1",
+      "name": "Foundation"
+    },
+    {
+      "description": "Emergency communication scenario specs and prototypes. Covers aircraft crash emergency and runway incursion alert — the highest-stakes, highest-urgency controller workflows.",
+      "id": "emergency-comms",
+      "label": "PHASE 2",
+      "name": "Emergency Comms"
+    },
+    {
+      "description": "Day-to-day controller coordination flows. Tower shift handoff, ground-tower coordination, supervisor oversight, and information display specs covering P1, P2, and P3 personas.",
+      "id": "routine-ops",
+      "label": "PHASE 3",
+      "name": "Routine Ops"
+    },
+    {
+      "description": "Field personnel interface for P4 (AGL Technicians) and P5 (Airfield Maintenance Operatives). Specs for movement area clearance, hazard reporting, and vehicle-user UI — gloves-on, outdoor lighting, split-attention context.",
+      "id": "ground-ops",
+      "label": "PHASE 4",
+      "name": "Ground Ops"
+    },
+    {
+      "description": "Interactive React+Tailwind screen implementations. Four prototypes covering emergency comms, ground ops, supervisor dashboard, and ATIS/NOTAM display — built against the design system tokens and a11y rules.",
+      "id": "prototypes",
+      "label": "PHASE 5",
+      "name": "Prototypes"
+    }
+  ],
+  "title": "clod"
+}

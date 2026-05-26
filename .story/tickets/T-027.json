@@ -1,0 +1,14 @@
+{
+  "blockedBy": [
+    "T-020"
+  ],
+  "completedDate": null,
+  "createdDate": "2026-05-26",
+  "description": "React+Tailwind prototype for the P3 supervisor situational overview. Implements whole-floor state, escalation queue, and inter-agency panel from the critiqued spec (T-019/T-020). Test at distance-readable scale — primary state must be legible at 1m+. Path: prototypes/src/screens/supervisor/.",
+  "id": "T-027",
+  "order": 30,
+  "phase": "prototypes",
+  "status": "open",
+  "title": "Supervisor dashboard prototype",
+  "type": "feature"
+}

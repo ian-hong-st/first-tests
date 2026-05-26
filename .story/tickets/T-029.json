@@ -1,0 +1,12 @@
+{
+  "blockedBy": [],
+  "completedDate": "2026-05-26",
+  "createdDate": "2026-05-26",
+  "description": "mermaid is unable to render the flowchart diagrams in the .md files. fix them",
+  "id": "T-029",
+  "order": 10,
+  "phase": "foundation",
+  "status": "complete",
+  "title": "fix mermaid diagrams",
+  "type": "chore"
+}

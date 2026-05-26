@@ -1,0 +1,14 @@
+{
+  "blockedBy": [
+    "T-015"
+  ],
+  "completedDate": null,
+  "createdDate": "2026-05-26",
+  "description": "Spec for the P1 (TWR) shift change handoff flow. Covers position relief checklist, active traffic summary, NOTAMs in force, equipment status, and verbal/visual handoff confirmation. Must handle mid-departure-sequence relief and overnight peak-fatigue context. Output: specs/tower-shift-handoff/spec.md.",
+  "id": "T-016",
+  "order": 20,
+  "phase": "routine-ops",
+  "status": "open",
+  "title": "Tower shift handoff spec",
+  "type": "feature"
+}

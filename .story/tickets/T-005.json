@@ -1,0 +1,14 @@
+{
+  "blockedBy": [
+    "T-004"
+  ],
+  "completedDate": "2026-05-26",
+  "createdDate": "2026-05-26",
+  "description": "Reusable component patterns and usage rules in design-system/components.md. Covers StatusBadge, inline banners, data tables, and other recurring UI elements. Each pattern references the token values it consumes and documents when/how to use it.",
+  "id": "T-005",
+  "order": 50,
+  "phase": "foundation",
+  "status": "complete",
+  "title": "Component patterns guide",
+  "type": "chore"
+}

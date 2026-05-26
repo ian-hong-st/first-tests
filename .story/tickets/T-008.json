@@ -1,0 +1,12 @@
+{
+  "blockedBy": [],
+  "completedDate": "2026-05-26",
+  "createdDate": "2026-05-26",
+  "description": "Desk research (public-domain sources) on ATC duties during an aircraft crash emergency. Covers triggering conditions, initial declaration sequence, ARFF notification, runway closure, phraseology, and recovery. Output: research/role-atc-crash.md. Sources: FAA 7110.65Z, ICAO Doc 4444 §15, ICAO Doc 9137 Pt 1.",
+  "id": "T-008",
+  "order": 10,
+  "phase": "emergency-comms",
+  "status": "complete",
+  "title": "Crash emergency role research",
+  "type": "task"
+}

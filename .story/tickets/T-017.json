@@ -1,0 +1,14 @@
+{
+  "blockedBy": [
+    "T-015"
+  ],
+  "completedDate": null,
+  "createdDate": "2026-05-26",
+  "description": "Spec for the P2 (GND) primary workflow: taxi clearance issuance, gate/stand coordination, vehicle movement deconfliction, and stop-bar state monitoring. Addresses P2-specific stressors: high volume of short-duration calls, many concurrent parties (pilots, ramp, ops vehicles). Output: specs/ground-controller-workflow/spec.md.",
+  "id": "T-017",
+  "order": 30,
+  "phase": "routine-ops",
+  "status": "open",
+  "title": "Ground Controller (P2) workflow spec",
+  "type": "feature"
+}

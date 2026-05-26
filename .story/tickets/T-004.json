@@ -1,0 +1,12 @@
+{
+  "blockedBy": [],
+  "completedDate": "2026-05-26",
+  "createdDate": "2026-05-26",
+  "description": "Single source of truth for visual values in design-system/tokens.md. Defines status palette (normal/advisory/caution/warning/alert/lost), neutral surface and text colors, typography scale (mono for callsigns, sans for prose), spacing, and motion tokens. All prototype values reference these by name.",
+  "id": "T-004",
+  "order": 40,
+  "phase": "foundation",
+  "status": "complete",
+  "title": "Design tokens",
+  "type": "chore"
+}

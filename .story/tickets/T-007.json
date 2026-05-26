@@ -1,0 +1,13 @@
+{
+  "blockedBy": [],
+  "claimedBySession": "41e4aab8-717a-4144-9c43-116ab98ad6a0",
+  "completedDate": "2026-05-26",
+  "createdDate": "2026-05-26",
+  "description": "Copy rules for safety-critical ops UI in design-system/voice.md. Terse, unambiguous, active voice. No marketing language. Standard ATC phraseology where applicable. Numbers and units always explicit. This file gates all spec drafting — no spec should embed UI copy without a voice standard to reference.",
+  "id": "T-007",
+  "order": 10,
+  "phase": "foundation",
+  "status": "complete",
+  "title": "Voice/tone guide",
+  "type": "chore"
+}

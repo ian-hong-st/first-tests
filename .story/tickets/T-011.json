@@ -1,0 +1,14 @@
+{
+  "blockedBy": [
+    "T-010"
+  ],
+  "completedDate": null,
+  "createdDate": "2026-05-26",
+  "description": "Heuristic review + accessibility audit of the aircraft crash emergency spec using the heuristic-review and accessibility-audit skills. Must produce a ranked findings list and a Self-review section appended to the spec. Gate before prototype work begins.",
+  "id": "T-011",
+  "order": 20,
+  "phase": "emergency-comms",
+  "status": "open",
+  "title": "Critique: aircraft crash spec",
+  "type": "task"
+}

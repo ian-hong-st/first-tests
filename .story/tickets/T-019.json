@@ -1,0 +1,14 @@
+{
+  "blockedBy": [
+    "T-015"
+  ],
+  "completedDate": null,
+  "createdDate": "2026-05-26",
+  "description": "Spec for the P3 (Supervisor/Watch Manager) dashboard: whole-floor state monitoring, escalation queue, staffing visibility, inter-agency coordination panel. Must support glance-from-distance scanning. P3 is often standing or walking — information density and primary state readability are critical. Output: specs/supervisor-overview/spec.md.",
+  "id": "T-019",
+  "order": 50,
+  "phase": "routine-ops",
+  "status": "open",
+  "title": "Supervisor situational overview spec",
+  "type": "feature"
+}

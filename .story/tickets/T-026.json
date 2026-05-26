@@ -1,0 +1,14 @@
+{
+  "blockedBy": [
+    "T-024"
+  ],
+  "completedDate": null,
+  "createdDate": "2026-05-26",
+  "description": "React+Tailwind prototype for the P4/P5 vehicle user interface: movement area clearance request and hazard reporting flows. Must be tested at reduced viewport (vehicle-mounted terminal) and with high-contrast simulation. Path: prototypes/src/screens/ground-ops/.",
+  "id": "T-026",
+  "order": 20,
+  "phase": "prototypes",
+  "status": "open",
+  "title": "Ground ops prototype",
+  "type": "feature"
+}

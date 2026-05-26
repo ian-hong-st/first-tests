@@ -1,0 +1,24 @@
+{
+  "features": {
+    "handovers": true,
+    "issues": true,
+    "reviews": true,
+    "roadmap": true,
+    "tickets": true
+  },
+  "language": "unknown",
+  "project": "clod",
+  "type": "generic",
+  "version": 2,
+  "recipeOverrides": {
+    "codexReviewBackends": [
+      "lenses"
+    ],
+    "reviewBackends": [
+      "lenses",
+      "agent"
+    ],
+    "handoverInterval": 3,
+    "maxTicketsPerSession": 3
+  }
+}

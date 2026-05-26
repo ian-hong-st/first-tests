@@ -1,0 +1,12 @@
+{
+  "blockedBy": [],
+  "completedDate": null,
+  "createdDate": "2026-05-26",
+  "description": "Spec for P5 (AMO) hazard reporting: FOD detection, bird strike, fluid spill, and surface condition reports. Flow from hazard observation to tower notification to runway closure coordination. Must minimise interaction steps — P5 is often driving and monitoring two radio channels concurrently. Output: specs/hazard-reporting/spec.md.",
+  "id": "T-023",
+  "order": 20,
+  "phase": "ground-ops",
+  "status": "open",
+  "title": "Hazard reporting flow spec",
+  "type": "feature"
+}

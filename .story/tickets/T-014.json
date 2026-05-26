@@ -1,0 +1,14 @@
+{
+  "blockedBy": [
+    "T-013"
+  ],
+  "completedDate": null,
+  "createdDate": "2026-05-26",
+  "description": "Heuristic review + accessibility audit of the runway incursion alert spec. Particular attention to alert urgency hierarchy, redundant cues (color + shape + text), and no-modal-blocker rule under time pressure. Append Self-review section to spec before phase closes.",
+  "id": "T-014",
+  "order": 30,
+  "phase": "emergency-comms",
+  "status": "open",
+  "title": "Critique: runway incursion spec",
+  "type": "task"
+}

@@ -1,0 +1,14 @@
+{
+  "blockedBy": [
+    "T-021"
+  ],
+  "completedDate": null,
+  "createdDate": "2026-05-26",
+  "description": "React+Tailwind prototype for the ATIS/NOTAM display panel. Implements current identifier, active NOTAM list, urgency highlighting, and stale-data state from T-021 spec. Path: prototypes/src/screens/atis-notam/.",
+  "id": "T-028",
+  "order": 40,
+  "phase": "prototypes",
+  "status": "open",
+  "title": "ATIS/NOTAM prototype",
+  "type": "feature"
+}
