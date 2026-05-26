@@ -21,53 +21,53 @@ Emergency phases follow ICAO Doc 9137 Pt 7:
 flowchart TD
 
     %% ── TRIGGERS ──────────────────────────────────────────────────────
-    T1([MAYDAY / PAN PAN\nreceived])
-    T2([SQUAWK 7700\ndetected on radar])
-    T3([Comms loss + no\nresponse 30 s])
-    T4([Visual: smoke / fire /\nstructural from cab])
-    T5([Ground report:\naccident already occurred])
+    T1([MAYDAY / PAN PAN received])
+    T2([SQUAWK 7700 detected on radar])
+    T3([Comms loss + no response 30 s])
+    T4([Visual: smoke / fire / structural from cab])
+    T5([Ground report: accident already occurred])
 
     %% ── D0: Prior declaration? ────────────────────────────────────────
     T1 & T2 & T3 --> D0
     T4 & T5 --> DACC
 
-    D0{Emergency\ndeclared\nby pilot?}
+    D0{Emergency declared by pilot?}
     D0 -- Yes --> DPHASE
-    D0 -- No  --> A0[ATC declares emergency\non behalf of flight\n7110.65Z §10-2-1]
+    D0 -- No  --> A0[ATC declares emergency on behalf of flight 7110.65Z §10-2-1]
     A0 --> DPHASE
 
     %% ── PHASE DECLARATION ─────────────────────────────────────────────
-    DPHASE{Assess\nemergency phase}
-    DPHASE -- Defect reported,\naccident unlikely --> PH1[PHASE: LOCAL STANDBY\nRFFS stands by\nthreshold]
-    DPHASE -- MAYDAY or\nhazardous defect --> PH2[PHASE: FULL EMERGENCY\nAll RFFS deployed\nto RWY]
-    DACC([Ground accident\nobserved]) --> PH3[PHASE: AIRCRAFT ACCIDENT\nCrash alarm activated\nimmediately]
+    DPHASE{Assess emergency phase}
+    DPHASE -- Defect reported, accident unlikely --> PH1[PHASE: LOCAL STANDBY RFFS stands by threshold]
+    DPHASE -- MAYDAY or hazardous defect --> PH2[PHASE: FULL EMERGENCY All RFFS deployed to RWY]
+    DACC([Ground accident observed]) --> PH3[PHASE: AIRCRAFT ACCIDENT Crash alarm activated immediately]
 
     PH1 --> INIT
     PH2 --> INIT
     PH3 --> INIT_ACC
 
     %% ── INITIAL ACTIONS (in-flight path) ──────────────────────────────
-    INIT[Confirm: aircraft type,\nPOB, fuel — ATIS-F\nPass ETL to RFFS]
+    INIT[Confirm: aircraft type, POB, fuel — ATIS-F Pass ETL to RFFS]
 
     INIT --> PAR1
 
     subgraph PAR1 [Parallel — immediate]
         direction LR
-        B1[Crash alarm → RFFS\nhotline: type / souls /\nfuel / phase / ETL]
-        B2[Notify P3 Supervisor\n'emergency declared'\nphase + RWY]
-        B3[Distress traffic broadcast\n'All stations…\ndistress traffic in progress']
+        B1[Crash alarm → RFFS hotline: type / souls / fuel / phase / ETL]
+        B2[Notify P3 Supervisor 'emergency declared' phase + RWY]
+        B3[Distress traffic broadcast 'All stations… distress traffic in progress']
     end
 
     PAR1 --> D1
 
     %% ── INITIAL ACTIONS (ground accident path) ────────────────────────
-    INIT_ACC[Crash alarm immediately\nFreeze all ground movement\nAdvise all airborne: hold/divert]
+    INIT_ACC[Crash alarm immediately Freeze all ground movement Advise all airborne: hold/divert]
     INIT_ACC --> PAR2
 
     subgraph PAR2 [Parallel — immediate]
         direction LR
-        C1[Crash alarm → RFFS\n'Accident occurred,\nRWY [XX]']
-        C2[Notify P3\nactivate AEP]
+        C1[Crash alarm → RFFS 'Accident occurred, RWY [XX]']
+        C2[Notify P3 activate AEP]
         C3[Distress traffic broadcast]
     end
 
@@ -79,89 +79,89 @@ flowchart TD
 
     subgraph AOC_CHAIN [P3 activates — parallel to TWR actions]
         direction TB
-        N1[P3 → AOC\ndedicated emergency line]
-        N2[AOC activates AEP:\nmedical / police /\nairport authority duty officer]
-        N3[AOC opens\nemergency log]
+        N1[P3 → AOC dedicated emergency line]
+        N2[AOC activates AEP: medical / police / airport authority duty officer]
+        N3[AOC opens emergency log]
         N1 --> N2 --> N3
     end
 
     %% ── COMMS CHECK ───────────────────────────────────────────────────
-    D1{Radio comms\nwith aircraft?}
-    D1 -- Yes --> E1[Confirm squawk 7700\nrequest souls + fuel]
-    D1 -- No  --> E2[Transmit in-the-blind\nguard 121.5 + last freq\nUse squawk ident Y/N]
+    D1{Radio comms with aircraft?}
+    D1 -- Yes --> E1[Confirm squawk 7700 request souls + fuel]
+    D1 -- No  --> E2[Transmit in-the-blind guard 121.5 + last freq Use squawk ident Y/N]
     E1 & E2 --> D2
 
     %% ── RUNWAY SELECTION ──────────────────────────────────────────────
-    D2{Runway\nselection}
-    D2 -- Pilot preference\nwindcheck OK --> D3
-    D2 -- Wind / RFFS\nrequires alternate --> F1[Coordinate alternate RWY\nwith GND + AGL P4\nverify PAPI/ILS live]
+    D2{Runway selection}
+    D2 -- Pilot preference / windcheck OK --> D3
+    D2 -- Wind/RFFS: alternate RWY --> F1[Coordinate alternate RWY with GND + AGL P4 verify PAPI/ILS live]
     F1 --> D3
 
     %% ── RUNWAY CLEAR? ─────────────────────────────────────────────────
     D3{RWY clear?}
-    D3 -- No --> F2[GND clears RWY:\nhold-short /\ncancel T/O clearances]
+    D3 -- No --> F2[GND clears RWY: hold-short / cancel T/O clearances]
     F2 --> D3
     D3 -- Yes --> G1
 
     %% ── APPROACH SEQUENCING ───────────────────────────────────────────
-    G1[Notify APP + ACC/Center\nhold or divert inbounds\nrequest NOTAM for RWY closure]
+    G1[Notify APP + ACC/Center hold or divert inbounds request NOTAM for RWY closure]
 
     G1 --> D4
 
-    D4{Inbound traffic\nconflict?}
-    D4 -- Hold --> G2[Issue holding clearance\npass ETL for delay estimate]
-    D4 -- Divert --> G3[Coordinate alternate arrival\npass squawk + freq]
+    D4{Inbound traffic conflict?}
+    D4 -- Hold --> G2[Issue holding clearance pass ETL for delay estimate]
+    D4 -- Divert --> G3[Coordinate alternate arrival pass squawk + freq]
     D4 -- Clear --> H1
     G2 & G3 --> H1
 
     %% ── RFFS POSITIONING ──────────────────────────────────────────────
-    H1[RFFS vehicles: route via GND\nRFFS 3-min clock running\nreceive 'in position' call]
+    H1[RFFS vehicles: route via GND RFFS 3-min clock running receive 'in position' call]
 
-    H1 --> H2[Issue landing clearance\n'RWY [XX], wind XXX/XX,\ncleared to land,\nemergency equipment standing by']
+    H1 --> H2[Issue landing clearance 'RWY [XX], wind XXX/XX, cleared to land, emergency equipment standing by']
 
     H2 --> D5
 
     %% ── AIRCRAFT ON GROUND ────────────────────────────────────────────
     D5{Aircraft status}
-    D5 -- Normal/controlled landing --> I1[Clear RFFS to aircraft\n'aircraft down RWY [XX],\ncleared to proceed']
-    D5 -- Crash / off-RWY --> I2[Clear RFFS to crash site\nProtect movement area\nAll traffic hold\nPHASE → AIRCRAFT ACCIDENT]
-    D5 -- Go-around / abort --> J1[Re-sequence:\nreissue or coordinate divert]
+    D5 -- Normal/controlled landing --> I1[Clear RFFS to aircraft 'aircraft down RWY [XX], cleared to proceed']
+    D5 -- Crash / off-RWY --> I2[Clear RFFS to crash site Protect movement area All traffic hold PHASE → AIRCRAFT ACCIDENT]
+    D5 -- Go-around / abort --> J1[Re-sequence: reissue or coordinate divert]
     J1 --> D2
 
     I1 & I2 --> POST_LAND
 
     %% ── POST-LANDING ──────────────────────────────────────────────────
-    POST_LAND[Declare RWY closed\nNotify APP + ACC/Center\nUpdate ATIS: 'RWY [XX] closed,\nemergency in progress']
+    POST_LAND[Declare RWY closed Notify APP + ACC/Center Update ATIS: 'RWY [XX] closed, emergency in progress']
 
-    POST_LAND --> LOG[Log: emergency time /\nground time /\nRFFS engagement time]
+    POST_LAND --> LOG[Log: emergency time / ground time / RFFS engagement time]
 
     LOG --> SPLIT
 
-    SPLIT --> M1[Controller relief\narranged by P3\nwritten statement ≤2 h]
+    SPLIT --> M1[Controller relief arranged by P3 written statement ≤2 h]
     SPLIT --> REOPEN
 
     %% ── TWR AUTHORITY HANDOFF ─────────────────────────────────────────
-    I2 -.->|RFFS on scene:\nRFFS commander owns\ncrash site — TWR\nretains airspace only| SPLIT
+    I2 -.->|RFFS on scene — TWR retains airspace| SPLIT
 
     %% ── 5-STEP REOPEN GATE ────────────────────────────────────────────
     subgraph REOPEN [RWY reopen — sequential gate, P3 owns]
         direction TB
-        R1["Step 1 — RFFS commander:\nscene clear, casualties evacuated,\nfire suppressed / no risk"]
-        R2["Step 2 — P5 AMO:\nFOD walk, surface inspection,\npavement + contamination check"]
-        R3["Step 3 — P4 AGL Tech:\nedge / threshold / TDZ lights,\nstop bars, PAPI serviceable"]
-        R4["Step 4 — P3 collects written\nconfirmation: RFFS ✓  P5 ✓  P4 ✓\nAuthorises AOC to cancel NOTAMs"]
-        R5["Step 5 — TWR receives\nAOC confirmation\nReopens RWY"]
+        R1["Step 1 — RFFS commander: scene clear, casualties evacuated, fire suppressed / no risk"]
+        R2["Step 2 — P5 AMO: FOD walk, surface inspection, pavement + contamination check"]
+        R3["Step 3 — P4 AGL Tech: edge / threshold / TDZ lights, stop bars, PAPI serviceable"]
+        R4["Step 4 — P3 collects written confirmation: RFFS ✓  P5 ✓  P4 ✓ Authorises AOC to cancel NOTAMs"]
+        R5["Step 5 — TWR receives AOC confirmation Reopens RWY"]
         R1 --> R2 --> R3 --> R4 --> R5
     end
 
-    R5 --> END1[Broadcast: 'distress\ntraffic ended'\nRelease holds in sequence]
-    END1 --> ATIS_UPDATE[Update ATIS — trailing\naction after TWR confirms open]
+    R5 --> END1[Broadcast: 'distress traffic ended' Release holds in sequence]
+    END1 --> ATIS_UPDATE[Update ATIS — trailing action after TWR confirms open]
     ATIS_UPDATE --> END_OPS([End: normal ops resumed])
 
     M1 --> END_DEBRIEF([End: controller debrief])
 
     %% ── NOTE: AAIB/NTSB HOLD ──────────────────────────────────────────
-    R1 -. "If accident investigation body\n(AAIB/NTSB) requires site access,\nStep 1 may be held indefinitely.\nTWR plans for indeterminate closure." .-> R2
+    R1 -.->|Investigation hold: AAIB/NTSB may delay| R2
 
     %% ── COMMS PRIORITY (maintained throughout) ───────────────────────
     subgraph PRIO [TWR comms priority — throughout]

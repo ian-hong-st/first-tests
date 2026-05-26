@@ -15,44 +15,44 @@
 ```mermaid
 flowchart TD
     A([CRASH ALERT RECEIVED]) --> B{Alert source}
-    B -->|ATC GND/TWR broadcast| C[Confirm crash location\nwith ATC GND]
+    B -->|ATC GND/TWR broadcast| C[Confirm crash location with ATC GND]
     B -->|Airport EOC notification| C
     B -->|Airline / handler report| C
 
-    C --> D{Movement area\naffected?}
+    C --> D{Movement area affected?}
 
-    D -->|Yes| E[Issue GROUND STOP —\nall ramp / apron movements]
-    D -->|No — off-airport or\nremote stand| F[Standby — monitor ATC;\nawait route clearance request]
+    D -->|Yes| E[Issue GROUND STOP — all ramp / apron movements]
+    D -->|No — off-airport or remote stand| F[Standby — monitor ATC; await route clearance request]
 
-    E --> G[Halt all pushbacks,\ntows, and fuel ops]
-    G --> H[Account for all GSE\nand vehicles on apron]
-    H --> I[Notify handling agents\nat all affected stands]
+    E --> G[Halt all pushbacks, tows, and fuel ops]
+    G --> H[Account for all GSE and vehicles on apron]
+    H --> I[Notify handling agents at all affected stands]
     F --> I
 
-    I --> J[Identify ARFF access route\nto crash site]
-    J --> K[Clear obstructions on\nARFF route — move GSE\nand parked equipment]
-    K --> L[Confirm route clear\nwith ARFF / Airport Ops]
+    I --> J[Identify ARFF access route to crash site]
+    J --> K[Clear obstructions on ARFF route — move GSE and parked equipment]
+    K --> L[Confirm route clear with ARFF / Airport Ops]
 
-    L --> M[Coordinate with ATC GND:\nrequest movement clearances\nfor emergency vehicles]
-    M --> N[Open gate / barrier access\nfor emergency vehicles]
+    L --> M[Coordinate with ATC GND: request movement clearances for emergency vehicles]
+    M --> N[Open gate / barrier access for emergency vehicles]
 
-    N --> O[Brief airline duty managers:\nstand closures and\narrival diversions]
-    O --> P[Report ramp status\nto Airport EOC]
+    N --> O[Brief airline duty managers: stand closures and arrival diversions]
+    O --> P[Report ramp status to Airport EOC]
 
     P --> Q{Incident still active?}
     Q -->|Yes — updates required| P
-    Q -->|No — all-clear from\nIncident Commander| R
+    Q -->|No — all-clear from Incident Commander| R
 
-    R([STAND-DOWN AUTHORISED]) --> S[Assess apron:\nGSE status, damage, FOD]
-    S --> T[Request FOD sweep —\ncoordinate AMO entry\nwith ATC GND]
+    R([STAND-DOWN AUTHORISED]) --> S[Assess apron: GSE status, damage, FOD]
+    S --> T[Request FOD sweep — coordinate AMO entry with ATC GND]
 
     T --> U{FOD sweep clear?}
-    U -->|No — hazard found| V[Report hazard to\nATC GND and Airport Ops]
+    U -->|No — hazard found| V[Report hazard to ATC GND and Airport Ops]
     V --> T
-    U -->|Yes| W[Resume ramp ops —\nsequence with ATC GND]
+    U -->|Yes| W[Resume ramp ops — sequence with ATC GND]
 
-    W --> X[Brief handling agents:\nreopening order and\nstand priorities]
-    X --> Y[Document incident timeline\nfor Airport report]
+    W --> X[Brief handling agents: reopening order and stand priorities]
+    X --> Y[Document incident timeline for Airport report]
     Y --> Z([RAMP OPS NORMAL])
 ```
 
