@@ -2,13 +2,13 @@
   "blockedBy": [
     "T-012"
   ],
-  "completedDate": null,
+  "completedDate": "2026-05-26",
   "createdDate": "2026-05-26",
   "description": "Full feature spec for the runway incursion alert UI. Covers detection display, alert severity tiers (ICAO categories A–D), controller acknowledgement flow, coordination handoffs, and recovery. Follow spec template. Output: specs/runway-incursion-alert/spec.md.",
   "id": "T-013",
-  "order": 20,
+  "order": 40,
   "phase": "emergency-comms",
-  "status": "inprogress",
+  "status": "complete",
   "title": "Runway incursion alert spec",
   "type": "feature"
 }

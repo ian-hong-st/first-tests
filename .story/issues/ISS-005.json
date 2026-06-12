@@ -1,0 +1,16 @@
+{
+  "components": [
+    "autonomous"
+  ],
+  "discoveredDate": "2026-05-26",
+  "id": "ISS-005",
+  "impact": "Guard-frequency acknowledgement state not defined",
+  "location": [],
+  "phase": null,
+  "relatedTickets": [],
+  "resolution": null,
+  "resolvedDate": null,
+  "severity": "medium",
+  "status": "open",
+  "title": "[ambiguous-ui-state] Guard-frequency acknowledgement state not defined"
+}

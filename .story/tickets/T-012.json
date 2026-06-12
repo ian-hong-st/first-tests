@@ -5,7 +5,7 @@
   "createdDate": "2026-05-26",
   "description": "Desk research on ATC duties during a runway incursion event. Public-domain sources: FAA 7110.65Z §3-1, ICAO Doc 4444, FAA AC 150/5210-20 (RSAT). Covers detection, alert categories (A–D), controller response, LAHSO implications, and coordination with adjacent sectors.",
   "id": "T-012",
-  "order": 10,
+  "order": 20,
   "phase": "emergency-comms",
   "status": "complete",
   "title": "Runway incursion research",

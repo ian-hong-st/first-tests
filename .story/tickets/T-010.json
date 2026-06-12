@@ -3,13 +3,14 @@
     "T-007",
     "T-009"
   ],
+  "claimedBySession": "41e4aab8-717a-4144-9c43-116ab98ad6a0",
   "completedDate": null,
   "createdDate": "2026-05-26",
   "description": "Full feature spec for the aircraft crash emergency UI flow, following the spec template (specs/_template/spec.md). Covers screens, states, error conditions, copy (per voice guide), and constraints (design-system/a11y-rules.md). Output: specs/aircraft-crash-emergency/spec.md.",
   "id": "T-010",
   "order": 10,
   "phase": "emergency-comms",
-  "status": "open",
+  "status": "inprogress",
   "title": "Aircraft crash emergency spec",
   "type": "feature"
 }

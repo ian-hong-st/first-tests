@@ -1,0 +1,16 @@
+{
+  "components": [
+    "autonomous"
+  ],
+  "discoveredDate": "2026-05-26",
+  "id": "ISS-003",
+  "impact": "§3d/§5/§8 repeat degraded-detection requirement",
+  "location": [],
+  "phase": null,
+  "relatedTickets": [],
+  "resolution": null,
+  "resolvedDate": null,
+  "severity": "medium",
+  "status": "open",
+  "title": "[duplication] §3d/§5/§8 repeat degraded-detection requirement"
+}

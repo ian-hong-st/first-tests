@@ -1,0 +1,16 @@
+{
+  "components": [
+    "autonomous"
+  ],
+  "discoveredDate": "2026-05-26",
+  "id": "ISS-002",
+  "impact": "Section 8 kept in research doc as design bridge note",
+  "location": [],
+  "phase": null,
+  "relatedTickets": [],
+  "resolution": null,
+  "resolvedDate": null,
+  "severity": "medium",
+  "status": "open",
+  "title": "[Separation of concerns — design implications placement] Section 8 kept in research doc as design bridge note"
+}
